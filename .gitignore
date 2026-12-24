@@ -1,0 +1,35 @@
+# Real logs hold other people's addresses and sometimes their passwords.
+# Only the synthetic samples are tracked.
+*.log
+*.log.*
+*.jsonl
+*.jsonl.*
+cowrie.json*
+!examples/sample_auth.log
+!examples/sample_cowrie.jsonl
+
+# Local reports
+/report*.md
+/report*.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

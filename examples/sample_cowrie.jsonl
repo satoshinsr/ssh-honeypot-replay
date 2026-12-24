@@ -1,0 +1,90 @@
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "ed521bbbb90b", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:20:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "admin", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "ed521bbbb90b", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:20:01.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "ed521bbbb90b", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:20:02.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "145f76cc1d7a", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:20:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "test", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "145f76cc1d7a", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:20:31.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "145f76cc1d7a", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:20:32.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "a7ba0378f603", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:21:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "guest", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "a7ba0378f603", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:21:01.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "a7ba0378f603", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:21:02.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "cae5528e270b", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:21:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "ubuntu", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "cae5528e270b", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:21:31.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "cae5528e270b", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:21:32.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "a02f67f52dcf", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:22:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "oracle", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "a02f67f52dcf", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:22:01.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "a02f67f52dcf", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:22:02.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "ce4ee78375db", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:22:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "postgres", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "ce4ee78375db", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:22:31.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "ce4ee78375db", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:22:32.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "66152ef999dd", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:23:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "ftpuser", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "66152ef999dd", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:23:01.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "66152ef999dd", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:23:02.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "59062e18b9cb", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:23:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "git", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "59062e18b9cb", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:23:31.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "59062e18b9cb", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:23:32.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "2dd79867ffad", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:24:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user01", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "2dd79867ffad", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:24:01.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "2dd79867ffad", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:24:02.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "49f246d49868", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:24:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user02", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "49f246d49868", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:24:31.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "49f246d49868", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:24:32.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "9c11afd08d0d", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:25:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user03", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "9c11afd08d0d", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:25:01.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "9c11afd08d0d", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:25:02.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "a3bf139d7412", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:25:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user04", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "a3bf139d7412", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:25:31.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "a3bf139d7412", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:25:32.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "5775a9043157", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:26:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user05", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "5775a9043157", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:26:01.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "5775a9043157", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:26:02.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "111f4d5a8788", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:26:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user06", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "111f4d5a8788", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:26:31.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "111f4d5a8788", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:26:32.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "f3164134609f", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:27:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user07", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "f3164134609f", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:27:01.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "f3164134609f", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:27:02.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "d3bbc05523d2", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:27:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user08", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "d3bbc05523d2", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:27:31.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "d3bbc05523d2", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:27:32.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "a762efa8037b", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:28:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user09", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "a762efa8037b", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:28:01.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "a762efa8037b", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:28:02.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "414bdb809873", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:28:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user10", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "414bdb809873", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:28:31.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "414bdb809873", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:28:32.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "81856cdfce53", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:29:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user11", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "81856cdfce53", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:29:01.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "81856cdfce53", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:29:02.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.23", "session": "28113a7e49f5", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:29:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "user12", "password": "sample-pass-00", "src_ip": "198.51.100.23", "session": "28113a7e49f5", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:29:31.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.23", "session": "28113a7e49f5", "sensor": "lab-decoy01", "timestamp": "2026-03-02T04:29:32.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.140", "session": "e0d3bbec0088", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:00.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-000", "src_ip": "198.51.100.140", "session": "e0d3bbec0088", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:01.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-001", "src_ip": "198.51.100.140", "session": "e0d3bbec0088", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:02.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-002", "src_ip": "198.51.100.140", "session": "e0d3bbec0088", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:03.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.140", "session": "e0d3bbec0088", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:04.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.140", "session": "d7ab566c816d", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:06.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-010", "src_ip": "198.51.100.140", "session": "d7ab566c816d", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:07.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-011", "src_ip": "198.51.100.140", "session": "d7ab566c816d", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:08.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-012", "src_ip": "198.51.100.140", "session": "d7ab566c816d", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:09.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.140", "session": "d7ab566c816d", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:10.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.140", "session": "f132589baff1", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:12.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-020", "src_ip": "198.51.100.140", "session": "f132589baff1", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:13.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-021", "src_ip": "198.51.100.140", "session": "f132589baff1", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:14.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-022", "src_ip": "198.51.100.140", "session": "f132589baff1", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:15.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.140", "session": "f132589baff1", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:16.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.140", "session": "65e4382fc78c", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:18.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-030", "src_ip": "198.51.100.140", "session": "65e4382fc78c", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:19.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-031", "src_ip": "198.51.100.140", "session": "65e4382fc78c", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:20.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-032", "src_ip": "198.51.100.140", "session": "65e4382fc78c", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:21.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.140", "session": "65e4382fc78c", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:22.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.140", "session": "61a4742ff72e", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:24.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-040", "src_ip": "198.51.100.140", "session": "61a4742ff72e", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:25.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-041", "src_ip": "198.51.100.140", "session": "61a4742ff72e", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:26.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-042", "src_ip": "198.51.100.140", "session": "61a4742ff72e", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:27.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.140", "session": "61a4742ff72e", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:28.000000Z"}
+{"eventid": "cowrie.session.connect", "src_ip": "198.51.100.140", "session": "ddfd29fcc9e3", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:30.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-050", "src_ip": "198.51.100.140", "session": "ddfd29fcc9e3", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:31.000000Z"}
+{"eventid": "cowrie.login.failed", "username": "root", "password": "sample-pass-051", "src_ip": "198.51.100.140", "session": "ddfd29fcc9e3", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:32.000000Z"}
+{"eventid": "cowrie.login.success", "username": "root", "password": "sample-pass-052", "src_ip": "198.51.100.140", "session": "ddfd29fcc9e3", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:33.000000Z"}
+{"eventid": "cowrie.session.closed", "src_ip": "198.51.100.140", "session": "ddfd29fcc9e3", "sensor": "lab-decoy01", "timestamp": "2026-03-02T11:30:34.000000Z"}
